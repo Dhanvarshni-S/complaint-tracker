@@ -24,6 +24,7 @@ const complaintSchema = new mongoose.Schema(
     },
     status: {
       type: String,
+      required: [true, "Status is required"],
       enum: {
         values: ["Open", "In Progress", "Resolved"],
         message: "{VALUE} is not a valid status",
