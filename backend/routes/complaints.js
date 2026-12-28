@@ -17,7 +17,7 @@ function sendError(res, error) {
 // Create a complaint
 router.post("/", async (req, res) => {
   try {
-    const { title, description, category } = req.body;
+    const { title, description, category } = req.body || {};
     const complaint = await Complaint.create({ title, description, category });
     res.status(201).json(complaint);
   } catch (error) {
@@ -42,7 +42,7 @@ router.patch("/:id", async (req, res) => {
     if (!complaint) {
       return res.status(404).json({ message: "Complaint not found" });
     }
-    complaint.status = req.body.status;
+    complaint.status = req.body?.status;
     await complaint.save();
     res.json(complaint);
   } catch (error) {
