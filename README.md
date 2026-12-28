@@ -2,7 +2,7 @@
 
 A small MERN app for reporting hostel or college problems, such as a broken fan or slow internet, and following them until they are resolved.
 
-![Complaint Tracker page](screenshot.png)
+![Complaint Tracker page](Screenshot.png)
 
 ## Features
 
